@@ -43,7 +43,7 @@ jobs:
       - name: Stage estate gitleaks baseline (as the reusable does)
         run: |
           set -euo pipefail
-          gh api "repos/hyperpolymath/standards/contents/config/gitleaks/estate-baseline.toml?ref=e13e2ea3dbbc9c7815e39c3749b4480514f555a6" -q .content \
+          gh api "repos/metadatastician/standards/contents/config/gitleaks/estate-baseline.toml?ref=e13e2ea3dbbc9c7815e39c3749b4480514f555a6" -q .content \
             | base64 -d > .gitleaks-estate.toml
           test -s .gitleaks-estate.toml
 
